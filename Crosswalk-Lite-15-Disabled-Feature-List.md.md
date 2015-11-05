@@ -27,4 +27,4 @@ Crosswalk Lite disable some features on Crosswalk for size reducing purpose:
 | Web MIDI                            | Disabled                       |  26K   |
 | Plugin                              | Disabled                       |  440K   |
 
-For Crosswalk Lite 10, refer to legacy document [[Crosswalk-Lite-Disabled-Feature-List]] 
+For Crosswalk Lite 10, refer to the legacy document [[Crosswalk-Lite-Disabled-Feature-List]] 
