@@ -24,5 +24,5 @@ Crosswalk Lite disable some features on Crosswalk for size reducing purpose:
 | Geolocation & Geofencing            | Disabled                       |  26K   |
 | Web Bluetooth                       | Disabled                       |  20K   |
 | Web Database                        | Disabled                       |  38K   |
-
-
+| Web MIDI                            | Disabled                       |  26K   |
+| Plugin                              | Disabled                       |  440K   |
